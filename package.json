@@ -25,7 +25,7 @@
     "cordis.patch.yml"
   ],
   "engines": {
-    "dsh": ">=0.0.1-rc.1 <2.0.0-0
+    "dsh": ">=0.0.1-rc.1 <2.0.0-0"
   },
   "peerDependencies": {
     "@deepseek-ai/dsh-llm": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <2.0.0-0",
